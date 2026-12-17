@@ -1,6 +1,9 @@
 import { motion } from 'framer-motion'
 import Button from '../components/Button'
 import Img from '../components/Img'
+import tshirt from '../assets/images/cnm-tshirt.jpg'
+import mug from '../assets/images/cnm-mug.jpg'
+import keychain from '../assets/images/cnm-kchain.jpg'
 const ease = [0.22, 1, 0.36, 1]
 const line = (d) => ({ initial: { y: '110%' }, animate: { y: 0 }, transition: { duration: 1, delay: d, ease } })
 export default function Hero() {
@@ -18,9 +21,9 @@ export default function Hero() {
         </motion.div>
       </div>
       <motion.div initial={{ opacity: 0, scale: 0.96 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: 1.2, delay: 0.3, ease }} className="relative h-[420px] sm:h-[520px] lg:col-span-5 lg:h-[640px]">
-        <Img label="Printed tee" i={0} className="absolute right-0 top-0 h-[68%] w-[72%] rounded-sm" />
-        <Img label="Custom mug" i={3} className="absolute bottom-0 left-0 h-[46%] w-[48%] rounded-sm ring-8 ring-warm" />
-        <Img label="Acrylic keychain" i={2} className="absolute bottom-[8%] right-[4%] h-[26%] w-[34%] rounded-sm ring-8 ring-warm" />
+        <Img src={tshirt} label="Printed tee" i={0} className="absolute right-0 top-0 h-[68%] w-[72%] rounded-sm" />
+        <Img src={mug} label="Custom mug" i={3} className="absolute bottom-0 left-0 h-[46%] w-[48%] rounded-sm ring-8 ring-warm" />
+      <Img src={keychain} label="Acrylic keychain" i={2} className="absolute bottom-[8%] right-[4%] h-[26%] w-[34%] rounded-sm ring-8 ring-warm" />
         <span className="absolute left-0 top-[12%] h-24 w-24 rounded-full bg-orange" aria-hidden />
       </motion.div>
       <a href="#collections" className="absolute bottom-6 left-5 hidden items-center gap-3 lg:left-10 md:flex" aria-label="Scroll">
