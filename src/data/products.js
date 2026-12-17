@@ -16,6 +16,7 @@ import laminate from '../assets/images/collections/laminate.jpg'
 import metalproduct from '../assets/images/collections/metal-product.jpg'
 import photopuzzle from '../assets/images/collections/photo-puzzle.jpg'
 import birthdaysouvenir from '../assets/images/collections/birthday-souvenir.jpg'
+import keychain from '../assets/images/collections/keychain.png'
 
 const imgMap = {
   'T-Shirts': tshirt,
@@ -36,14 +37,15 @@ const imgMap = {
   'Metal Products': metalproduct,
   'Photo Puzzles': photopuzzle,
   'Birthday Souvenirs': birthdaysouvenir,
+  'Keychains': keychain,
 }
 
 export const categories = [
   { name: 'Apparel', items: ['T-Shirts', 'Polo Shirts', 'Long Sleeves'] },
   { name: 'Everyday Essentials', items: ['Tote Bags', 'Mugs', 'Mousepads', 'Notepads', 'Bookmarks'] },
-  { name: 'Custom Accessories', items: ['Keychains', 'Stickers', 'Acrylic Products', 'Metal Products', 'PVC Products', 'Ref Magnets'] },
+  { name: 'Custom Accessories', items: ['Keychains', 'Stickers', 'Acrylic Products', 'Metal Products', 'Ref Magnets'] },
   { name: 'Print & Personalization', items: ['Calling Cards', 'ID Cards', 'Laminated Products', 'Photo Puzzles', 'Invitations'] },
-  { name: 'Special Occasions', items: ['Wedding Souvenirs', 'Birthday Souvenirs', 'Reunion Souvenirs', 'Personalized Gifts', 'Customized Bundles'] },
+  { name: 'Special Occasions', items: ['Birthday Souvenirs'] },
 ]
 export const products = categories.flatMap((c) => c.items.map((name) => ({ name, category: c.name, img: imgMap[name] ?? null })))
 export const gallery = [

@@ -1,13 +1,14 @@
 import { services } from '../data/services'
 import SectionHeading, { Reveal } from '../components/SectionHeading'
 import Img from '../components/Img'
+import studio from '../assets/images/collections/studio-production.png'
 export default function Services() {
   return (
     <section id="services" className="bg-beige py-24 lg:py-32">
       <div className="mx-auto grid max-w-[1440px] gap-14 px-5 lg:grid-cols-12 lg:px-10">
         <div className="lg:col-span-5 lg:sticky lg:top-28 lg:self-start">
           <SectionHeading label="Services" title={'Your Vision.\nOur Craft.'} />
-          <Reveal delay={0.1}><Img label="Studio production" i={2} className="mt-10 hidden aspect-[4/5] w-3/4 rounded-sm lg:block" /></Reveal>
+          <Reveal delay={0.1}><Img src={studio} label="Studio production" i={2} className="mt-10 hidden aspect-[4/5] w-3/4 rounded-sm lg:block" /></Reveal>
         </div>
         <ol className="lg:col-span-7">
           {services.map(([t, d], i) => (
